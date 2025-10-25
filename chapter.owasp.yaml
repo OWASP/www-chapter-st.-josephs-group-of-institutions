@@ -1,0 +1,26 @@
+leaders:
+  - name: Ram Praveen
+    email: ram.praveen@owasp.org
+    github: int16-Justin
+  - name: Mariappan Esakkiappan
+    email: mariappan.esakkiappan@owasp.org
+    github: 0xmariz
+  - name: Tamizh Selvi
+    email: tamizh.selvi@owasp.org
+location:
+  country: India
+  country_code: IN
+  region: Karnataka
+  city: Bangalore
+  latitude: 12.97820685
+  longitude: 77.70993276084445
+name: OWASP St. Joseph's Group of Institutions
+repositories:
+  - name: www-chapter-st.-josephs-group-of-institutions
+    url: https://github.com/OWASP/www-chapter-st.-josephs-group-of-institutions
+    description: OWASP Foundation Web Repository
+tags:
+  - OWASP-SJCE Upcoming Events
+  - OWASP-SJCE Speakers
+  - owasp-SJCE
+website: https://owasp.org/www-chapter-st.-josephs-group-of-institutions
